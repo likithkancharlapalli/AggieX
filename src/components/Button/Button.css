@@ -1,0 +1,110 @@
+.finch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.15s cubic-bezier(0.25, 1, 0.5, 1);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  border: 2px solid transparent;
+}
+.finch-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+.finch-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.finch-btn:hover::before {
+  opacity: 0.15;
+}
+
+.finch-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* --- Variants --- */
+
+/* Primary Button */
+.finch-btn-primary {
+  background: var(--primary-orange);
+  color: #ffffff;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.15);
+}
+.finch-btn-primary:hover {
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.15);
+}
+
+/* Secondary Button */
+.finch-btn-secondary {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 2px solid var(--gray-light);
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.08);
+}
+.finch-btn-secondary:hover {
+  border-color: var(--gray-medium);
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.08);
+}
+[data-theme='dark'] .finch-btn-secondary {
+  border-color: var(--gray-dark);
+}
+
+/* Outline Button */
+.finch-btn-outline {
+  background: transparent;
+  color: var(--text-color);
+  border: 2px solid var(--primary-navy);
+  box-shadow: 0 4px 0px rgba(0, 0, 0, 0.15);
+}
+[data-theme='dark'] .finch-btn-outline {
+  border-color: var(--gray-light);
+}
+
+/* Clear/Ghost Button */
+.finch-btn-ghost {
+  background: transparent;
+  color: var(--text-color);
+}
+.finch-btn-ghost:hover {
+  background: var(--gray-lighter);
+  box-shadow: none;
+}
+
+/* --- Sizes --- */
+.finch-btn-sm {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.finch-btn-md {
+  height: 48px;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+.finch-btn-lg {
+  height: 56px;
+  padding: 0 24px;
+  font-size: 18px;
+  border-radius: 999px;
+}

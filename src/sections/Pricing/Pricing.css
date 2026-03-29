@@ -1,0 +1,168 @@
+.pricing-section {
+  padding: 6rem 0;
+  background-color: #0b1120; /* Deep dark blue */
+  color: #ffffff;
+}
+
+.pricing-category {
+  margin-bottom: 4rem;
+}
+
+.mt-8 {
+  margin-top: 6rem;
+}
+
+.pricing-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 1.5rem;
+}
+
+.pricing-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.monthly-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.bundle-grid {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 900px;
+}
+
+.pricing-card {
+  background: rgba(255, 255, 255, 0.05); /* Slight transparent card */
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.pricing-card:hover {
+  transform: translateY(-4px);
+}
+
+.pricing-card.highlight {
+  border: 2px solid var(--primary-orange);
+  background: rgba(247, 148, 29, 0.03); /* Faint orange bg */
+}
+
+.plan-pill {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.plan-pill.gray {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.plan-pill.orange {
+  background: rgba(247, 148, 29, 0.2);
+  color: var(--primary-orange);
+}
+
+.plan-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.plan-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.price-val {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.price-interval {
+  font-size: 1rem;
+  opacity: 0.5;
+}
+
+.plan-apps {
+  color: var(--primary-orange);
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.plan-cycle {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 2.5rem;
+  min-height: 1.2rem;
+}
+
+.card-middle {
+  flex-grow: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 1.5rem 0;
+}
+
+.plan-cost {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 0.25rem;
+}
+
+.plan-margin {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #27c93f; /* Green */
+  margin-bottom: 1.5rem;
+}
+
+.plan-quote {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.card-bottom {
+  margin-top: 1.5rem;
+}
+
+.w-full {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .monthly-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .monthly-grid {
+    grid-template-columns: 1fr;
+  }
+  .bundle-grid {
+    grid-template-columns: 1fr;
+  }
+  .pricing-card {
+    padding: 1.5rem;
+  }
+}

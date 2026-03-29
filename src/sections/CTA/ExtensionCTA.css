@@ -1,0 +1,53 @@
+.extension-cta {
+  padding: 4rem 0 8rem;
+  background-color: var(--bg-color);
+}
+
+.cta-card {
+  background: linear-gradient(135deg, rgba(247, 148, 29, 0.1), rgba(247, 148, 29, 0.02));
+  border: 1px solid rgba(247, 148, 29, 0.2);
+  border-radius: 24px;
+  padding: 5rem 3rem;
+  text-align: center;
+  box-shadow: 0px 4px 0px rgba(0,0,0,0.05); /* Duolingo card shadow */
+}
+
+[data-theme='dark'] .cta-card {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  color: var(--primary-navy);
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+}
+
+[data-theme='dark'] .cta-content h2 {
+  color: var(--white);
+}
+
+.cta-content p {
+  color: var(--gray-medium);
+  margin-bottom: 3rem;
+}
+
+[data-theme='dark'] .cta-content p {
+  color: var(--gray-light);
+}
+
+.cta-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .cta-card {
+    padding: 3rem 1.5rem;
+  }
+}
